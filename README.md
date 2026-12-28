@@ -36,5 +36,4 @@ NOTES
 3. This is a learning project using binary structure files.
 4. Do not manually edit or delete the .dat files while the program is running.
 5. The fine is Rs. 5 per late calendar day, based on the system date.
-6. 
-7. The issue record is identified by its generated Issue ID when returning a book.
+6. The issue record is identified by its generated Issue ID when returning a book.
